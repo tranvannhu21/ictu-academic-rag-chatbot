@@ -622,5 +622,29 @@
     "hieu_luc": "mot_phan",
     "trang_thai_duyet": "da_tai",
     "ghi_chu": "PDF có sẵn text OCR; 153 trang (bỏ trang trống/chỉ có số trang: 96, 149), không có PII. Chứa QĐ 251/2023 (Chuẩn đầu ra cũ), QĐ 580/2021 (Quy chế ĐT cũ), QĐ 952/2021 (ĐRL cũ) và danh mục 23 ngành hữu ích tra cứu đối chiếu cho khóa K22; các quy định mới hơn xem tại DOC-40..42 và DOC-49."
+  },
+  {
+    "id": "DOC-53",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Quyết định số 648/QĐ-ĐHCNTT&TT ngày 30/9/2021 về Quy trình phối hợp với gia đình người học",
+    "file_path": "data/raw/quy_che/qd_648_2021_quy_trinh_phoi_hop_gia_dinh_nguoi_hoc.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 7 trang (không có trang trống), không có PII. Trang 3-7 là bảng quy trình 11 đầu mục phối hợp giữa nhà trường và gia đình người học (cảnh báo học tập, nợ học phí, kết quả rèn luyện, khen thưởng, kỷ luật, thôi học/bảo lưu, tốt nghiệp, BHYT, nộp hồ sơ, đóng học phí)."
+  },
+  {
+    "id": "DOC-54",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Quyết định số 585/QĐ-ĐHCNTT&TT ngày 04/8/2022 ban hành Đề án Chuyển đổi mô hình GVCN, CVHT giai đoạn 2022 - 2025",
+    "file_path": "data/raw/quy_che/qd_585_2022_de_an_chuyen_doi_gvcn_cvht.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "mot_phan",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 23 trang (không có trang trống), không có PII. Nêu cơ cấu, chức năng nhiệm vụ của Bộ phận Hỗ trợ sinh viên (HSMC) và trách nhiệm phối hợp với Khoa chuyên môn, Phòng CTHSSV, Phòng Đào tạo, Phòng KH-TC; hữu ích trả lời câu hỏi sinh viên liên hệ đơn vị nào cho từng thủ tục."
   }
 ]
