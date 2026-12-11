@@ -38,7 +38,7 @@ from backend.rag_engine import (
 from scripts.clean_and_chunk import chunk_blocks, clean_page_text, split_sections
 from scripts.extract_and_ocr import process_document
 
-FRONTEND_DIR = REPO_ROOT / "frontend"
+FRONTEND_OUT_DIR = REPO_ROOT / "frontend" / "out"
 RESULTS_PATH = REPO_ROOT / "results" / "embedding_comparison.json"
 ADMIN_TOKEN = os.environ.get("ADMIN_TOKEN", "ictu-admin-2026")
 VALID_MANG = {"hoc_phi", "hoc_bong", "quy_che"}
@@ -299,9 +299,5 @@ async def admin_upload_document(
     }
 
 
-if FRONTEND_DIR.exists():
-    app.mount("/static", StaticFiles(directory=str(FRONTEND_DIR)), name="static")
-
-    @app.get("/")
-    def serve_index() -> FileResponse:
-        return FileResponse(str(FRONTEND_DIR / "index.html"))
+if FRONTEND_OUT_DIR.exists():
+    app.mount("/", StaticFiles(directory=str(FRONTEND_OUT_DIR), html=True), name="frontend")
