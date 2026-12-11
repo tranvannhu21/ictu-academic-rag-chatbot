@@ -466,5 +466,41 @@
     "hieu_luc": "con_hieu_luc",
     "trang_thai_duyet": "da_tai",
     "ghi_chu": "PDF scan (chưa có OCR); 10 trang (trang 10 trắng), có danh sách 192 SV + STK (79 XS, 68 Giỏi, 45 Khá; tổng 970.957.000đ) — cần loại bỏ PII khi chunk; căn cứ QĐ 51, QĐ 365, QĐ 499, QĐ 987."
+  },
+  {
+    "id": "DOC-40",
+    "mang": "quy_che",
+    "ten_tai_lieu": "QĐ 113/QĐ-ĐHCNTT&TT (29/01/2024) - Quy định tổ chức, đánh giá hoạt động ngoại khóa cho sinh viên ĐHCQ",
+    "file_path": "data/raw/quy_che/qd_113_2024_quy_dinh_hoat_dong_ngoai_khoa.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (chưa có OCR); 12 trang, không có PII; thay thế QĐ 929/QĐ-ĐHCNTT&TT (24/11/2016); căn cứ QĐ 256/QĐ-ĐHCNTT&TT (14/04/2023)."
+  },
+  {
+    "id": "DOC-41",
+    "mang": "quy_che",
+    "ten_tai_lieu": "QĐ 112/QĐ-ĐHCNTT&TT (29/01/2024) - Quy chế đánh giá kết quả rèn luyện của sinh viên ĐHCQ",
+    "file_path": "data/raw/quy_che/qd_112_2024_quy_che_danh_gia_ket_qua_ren_luyen.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (chưa có OCR); 17 trang (5 chương, 23 điều + 3 biểu đánh giá), không có PII; thay thế QĐ 952/QĐ-ĐHCNTT&TT (30/12/2021); áp dụng từ HK2 năm học 2023-2024."
+  },
+  {
+    "id": "DOC-42",
+    "mang": "quy_che",
+    "ten_tai_lieu": "QĐ 256/QĐ-ĐHCNTT&TT (14/04/2023) - Quy định về công tác người học tại Trường ĐH CNTT&TT",
+    "file_path": "data/raw/quy_che/qd_256_2023_quy_dinh_cong_tac_nguoi_hoc.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (chưa có OCR); 28 trang (5 chương, 30 điều + Phụ lục khung xử lý kỷ luật), không có PII; thay thế QĐ 862/QĐ-ĐHCNTT&TT (31/10/2016)."
   }
 ]
