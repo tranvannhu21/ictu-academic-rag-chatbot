@@ -898,5 +898,29 @@
     "hieu_luc": "con_hieu_luc",
     "trang_thai_duyet": "da_tai",
     "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 4 trang (không có trang trống), không có PII. Trang 3-4 nêu chi tiết điều kiện xét cấp HBKKHT (tối thiểu 15 tín chỉ, không điểm F trừ GDTC, thang điểm 2.50/3.20/3.60, ghép rèn luyện) và mức cấp theo QĐ 239/QĐ-ĐHCNTT&TT ngày 12/04/2022 (hệ 4.5 năm: 1.370k/1.270k/1.170k; hệ 4 năm: 1.180k/1.080k/980k/tháng, cấp 5 tháng/kỳ)."
+  },
+  {
+    "id": "DOC-76",
+    "mang": "hoc_phi",
+    "ten_tai_lieu": "Thông báo số 219/TB-ĐHCNTT&TT ngày 26/05/2025 về việc nộp hồ sơ hưởng chính sách miễn, giảm học phí; hỗ trợ chi phí học tập; hỗ trợ học tập; trợ cấp xã hội năm học 2025-2026",
+    "file_path": "data/raw/hoc_phi/tb_219_2025_che_do_chinh_sach_mghp_tcxh.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-12",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 13 trang (không có trang trống), không có PII. Bao gồm đối tượng/hồ sơ MGHP (100%, 70%, 50%), HTCPHT (60% LCS), HTHT (100% LCS), TCXH (4 đối tượng), lịch nộp K20-K24 tại P.106 C1 và Mẫu 01-07."
+  },
+  {
+    "id": "DOC-77",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Công văn số 571/ĐHCNTT&TT ngày 24/12/2025 về việc xét tốt nghiệp năm 2026 cho sinh viên",
+    "file_path": "data/raw/quy_che/cv_571_2025_ke_hoach_xet_tot_nghiep_2026.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-12",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF có sẵn text layer (KHÔNG cần OCR); 3 trang (không có trang trống), không có PII. Lưu ý lọc watermark ký số (Bui Thi Huong Thom / Do Dinh Cuong) khi chunking. Nêu 5 đợt xét tốt nghiệp 2026, quy trình 10 bước và chuẩn đầu ra Ngoại ngữ (QĐ 1170/2025), Tin học, GDQP, GDTC."
   }
 ]
