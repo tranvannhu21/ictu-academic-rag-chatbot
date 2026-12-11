@@ -574,5 +574,53 @@
     "hieu_luc": "mot_phan",
     "trang_thai_duyet": "da_tai",
     "ghi_chu": "PDF có sẵn text OCR; 255 trang (bỏ trang trống/chỉ có số trang: 255), không có PII. Đa số quy định nền cũ đã bị thay thế bởi DOC-40..42 và bản 2021-2022, nhưng bổ sung riêng QĐ 693/2011 (văn hóa học đường), QĐ 223/2017 (quản lý văn bằng), Chương III (tr. 240-241: phúc khảo, QĐ 543/2009, hoãn thi, ĐK bổ sung, hủy học phần) và 17 CTĐT (tr. 129-239)."
+  },
+  {
+    "id": "DOC-49",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Sổ tay sinh viên Trường ĐH CNTT&TT (Bản 2026 - Khóa 25)",
+    "file_path": "data/raw/quy_che/so_tay_sinh_vien_2026.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF có sẵn text OCR; 164 trang (bỏ trang trống/chỉ có số trang: 143), không có danh sách PII (ảnh chụp màn hình đã làm mờ/dùng mẫu). Văn bản trụ cột mới nhất: chứa QĐ 256/2023, QĐ 112/2024, QĐ 1146/2017, QĐ 113/2024, Nghị định 238/2025/NĐ-CP (03/9/2025, thay NĐ 81/2021 & NĐ 97/2023 về học phí/miễn giảm), QĐ 488/QĐ-ĐHCNTT&TT (23/3/2026, quy định học bổng mới nhất thay QĐ 51/2021, 365/2024, 499/2025), Nội/ngoại trú (TT 27/2011, TT 27/2009, QĐ 05/2020/QĐ-UBND & 11/2021), QĐ 515/QĐ-ĐHCNTT&TT (15/4/2025, Quy chế đào tạo ĐH mới nhất áp dụng từ K20 thay QĐ 580/2021), QĐ 1170/QĐ-ĐHCNTT&TT (12/8/2025, Chuẩn đầu ra Ngoại ngữ & Tin học mới nhất thay QĐ 447/2024), link Google Sheets CTĐT 6 khoa/viện (tr. 148), hướng dẫn sinhvien.ictu.edu.vn & thanh toán QR (tr. 149-161), khảo sát giảng viên (tr. 162-164)."
+  },
+  {
+    "id": "DOC-50",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Sổ tay sinh viên Trường ĐH CNTT&TT (Bản 2025 - Khóa 24)",
+    "file_path": "data/raw/quy_che/so_tay_sinh_vien_2025.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "mot_phan",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF có sẵn text OCR; 158 trang (không có trang trống), không có danh sách PII. Chứa QĐ 515/2025 (Quy chế đào tạo ĐH) và QĐ 1170/2025 (Chuẩn đầu ra NN & TH) còn hiệu lực, QĐ 256/2023, QĐ 112/2024, QĐ 1146/2017, QĐ 113/2024, Nội/ngoại trú, link CTĐT 6 khoa/viện (tr. 145), hướng dẫn dangkytinchi.ictu.edu.vn & khảo sát HSMC; phần NĐ 81/2021 và QĐ 51/2021+365/2024+499/2025 đã được thay thế bởi NĐ 238/2025 và QĐ 488/2026 trong DOC-49."
+  },
+  {
+    "id": "DOC-51",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Sổ tay sinh viên Trường ĐH CNTT&TT (Bản 2024 - Khóa 23)",
+    "file_path": "data/raw/quy_che/so_tay_sinh_vien_2024.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "mot_phan",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF có sẵn text OCR; 160 trang (bỏ trang trống/chỉ có số trang: 160). Lưu ý PII khi chunking: trang 156 có ảnh minh họa HSMC chứa tên & MSV mẫu (Nguyễn Hữu Bắc / DTC21H4802010269). Chứa QĐ 580/2021 (Quy chế ĐT cũ) và QĐ 447/2024 (Chuẩn đầu ra cũ) hữu ích tra cứu lịch sử áp dụng cho khóa K23, cùng NĐ 81/2021, QĐ 51/2021+365/2024, QĐ 929/2016 (đã bị thay thế bởi DOC-42, DOC-49)."
+  },
+  {
+    "id": "DOC-52",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Sổ tay sinh viên Trường ĐH CNTT&TT (Bản 2023 - Khóa 22)",
+    "file_path": "data/raw/quy_che/so_tay_sinh_vien_2023.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "mot_phan",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF có sẵn text OCR; 153 trang (bỏ trang trống/chỉ có số trang: 96, 149), không có PII. Chứa QĐ 251/2023 (Chuẩn đầu ra cũ), QĐ 580/2021 (Quy chế ĐT cũ), QĐ 952/2021 (ĐRL cũ) và danh mục 23 ngành hữu ích tra cứu đối chiếu cho khóa K22; các quy định mới hơn xem tại DOC-40..42 và DOC-49."
   }
 ]
