@@ -646,5 +646,113 @@
     "hieu_luc": "mot_phan",
     "trang_thai_duyet": "da_tai",
     "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 23 trang (không có trang trống), không có PII. Nêu cơ cấu, chức năng nhiệm vụ của Bộ phận Hỗ trợ sinh viên (HSMC) và trách nhiệm phối hợp với Khoa chuyên môn, Phòng CTHSSV, Phòng Đào tạo, Phòng KH-TC; hữu ích trả lời câu hỏi sinh viên liên hệ đơn vị nào cho từng thủ tục."
+  },
+  {
+    "id": "DOC-55",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Quyết định số 1468/QĐ-ĐHCNTT&TT ngày 30/9/2025 ban hành Quy định về công tác chủ nhiệm lớp và hỗ trợ sinh viên",
+    "file_path": "data/raw/quy_che/qd_1468_2025_cong_tac_cnl_htsv.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 21 trang (không có trang trống), không có PII (Phụ lục 1 & 2 trang 18-21 là mẫu biểu trống). Thay thế QĐ 650/QĐ-ĐHCNTT&TT ngày 30/9/2021."
+  },
+  {
+    "id": "DOC-56",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Quyết định số 715/QĐ-ĐHCNTT&TT ngày 15/9/2022 ban hành Quy định quản lý phôi bằng và cấp phát văn bằng giáo dục đại học",
+    "file_path": "data/raw/quy_che/qd_715_2022_quan_ly_phoi_bang_cap_phat.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 14 trang (không có trang trống), không có PII. Thay thế QĐ 223/QĐ-ĐHCNTT&TT ngày 24/11/2016."
+  },
+  {
+    "id": "DOC-57",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Quyết định số 813/QĐ-ĐHCNTT&TT ngày 12/09/2013 về việc ban hành Quy tắc ứng xử trong nhà trường",
+    "file_path": "data/raw/quy_che/qd_813_2013_quy_tac_ung_xu_nha_truong.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 9 trang (không có trang trống), không có PII. Quy định quy tắc ứng xử đối với CBVC và sinh viên."
+  },
+  {
+    "id": "DOC-58",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Quyết định số 989/QĐ-ĐHCNTT&TT ngày 30/9/2024 ban hành Quy định về hồ sơ sinh viên và ứng dụng CNTT trong quản lý hồ sơ sinh viên",
+    "file_path": "data/raw/quy_che/qd_989_2024_ho_so_sinh_vien.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 8 trang (không có trang trống), không có PII (trang 8 là Phụ lục mẫu Lý lịch sinh viên trống)."
+  },
+  {
+    "id": "DOC-59",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Quyết định số 1333/QĐ-ĐHCNTT&TT ngày 22/11/2024 ban hành Nội quy giảng dạy và học tập trên giảng đường",
+    "file_path": "data/raw/quy_che/qd_1333_2024_noi_quy_giang_duong.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 5 trang (không có trang trống), không có PII. Áp dụng đối với giảng viên và người học."
+  },
+  {
+    "id": "DOC-60",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Quyết định số 679/QĐ-ĐHCNTT&TT ngày 08/8/2023 ban hành Đề án Mô hình một cửa Hỗ trợ sinh viên giai đoạn 2023 - 2030",
+    "file_path": "data/raw/quy_che/qd_679_2023_de_an_mot_cua_htsv.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 57 trang (không có trang trống), không có PII. Chứa 18 quy trình giải quyết thủ tục hành chính của người học (xác nhận SV/vay vốn, ĐK học muộn/cải thiện/hủy HP, bảo lưu, tiếp tục học, chuyển lớp/ngành, phúc khảo, ngoại ngữ/IC3, lấy bằng/rút hồ sơ, GCN tốt nghiệp, bảng điểm, xét/hoãn xét tốt nghiệp, cấp lại thẻ SV/ngân hàng, nhập học bổ sung, chuyển trường, thôi học)."
+  },
+  {
+    "id": "DOC-61",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Quyết định số 346/QĐ-ĐHCNTT&TT ngày 20/03/2025 ban hành Quy định mặc đồng phục của viên chức, người lao động, sinh viên",
+    "file_path": "data/raw/quy_che/qd_346_2025_quy_dinh_mac_dong_phuc.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 5 trang (không có trang trống), không có PII."
+  },
+  {
+    "id": "DOC-62",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Quyết định số 466/QĐ-ĐHCNTT&TT ngày 08/04/2025 ban hành Bộ Quy tắc ứng xử trên mạng xã hội của người học",
+    "file_path": "data/raw/quy_che/qd_466_2025_quy_tac_ung_xu_mxh_nguoi_hoc.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 9 trang (không có trang trống), không có PII."
+  },
+  {
+    "id": "DOC-63",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Quyết định số 1876/QĐ-ĐHCNTT&TT ngày 28/11/2025 ban hành Quy định quản lý, sử dụng hộp thư điện tử của người học",
+    "file_path": "data/raw/quy_che/qd_1876_2025_quan_ly_su_dung_email_nguoi_hoc.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF có sẵn text layer (KHÔNG cần OCR); 5 trang (không có trang trống), không có PII. Lưu ý lọc bỏ watermark ký số (Pham Thi Huong / Hieu truong Phung Trung Nghia da ky) lặp lại ở mỗi trang khi chunking."
   }
 ]
