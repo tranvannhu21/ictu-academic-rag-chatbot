@@ -886,5 +886,17 @@
     "hieu_luc": "con_hieu_luc",
     "trang_thai_duyet": "da_tai",
     "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 15 trang (không có trang trống), không có PII thật. Thay thế QĐ 739/2016; kèm Quy trình và Mẫu TTTN_01..TTTN_08."
+  },
+  {
+    "id": "DOC-75",
+    "mang": "hoc_bong",
+    "ten_tai_lieu": "Công văn số 423/ĐHCNTT&TT ngày 04/10/2022 về việc xét học bổng KKHT học kì II năm học 2021-2022 (kèm Điều kiện xét cấp & Mức học bổng theo QĐ 239/2022)",
+    "file_path": "data/raw/hoc_bong/cv_423_2022_xet_hbkkht_hk2_2021_2022.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-12",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (CẦN OCR trước khi chunking); 4 trang (không có trang trống), không có PII. Trang 3-4 nêu chi tiết điều kiện xét cấp HBKKHT (tối thiểu 15 tín chỉ, không điểm F trừ GDTC, thang điểm 2.50/3.20/3.60, ghép rèn luyện) và mức cấp theo QĐ 239/QĐ-ĐHCNTT&TT ngày 12/04/2022 (hệ 4.5 năm: 1.370k/1.270k/1.170k; hệ 4 năm: 1.180k/1.080k/980k/tháng, cấp 5 tháng/kỳ)."
   }
 ]
