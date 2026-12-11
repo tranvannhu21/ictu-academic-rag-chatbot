@@ -1,0 +1,35 @@
+[
+  {
+    "n_evaluated": 120,
+    "recall_at_3": 0.6667,
+    "mrr": 0.592,
+    "citation_accuracy": 0.5083,
+    "form_accuracy": 0.8485,
+    "live_link_rate": 0.7879,
+    "context_adherence": 0.825,
+    "avg_latency_sec": 10.2293,
+    "config": "vietnamese-bi-encoder"
+  },
+  {
+    "n_evaluated": 120,
+    "recall_at_3": 0.7407,
+    "mrr": 0.664,
+    "citation_accuracy": 0.5167,
+    "form_accuracy": 0.9697,
+    "live_link_rate": 0.6364,
+    "context_adherence": 0.852,
+    "avg_latency_sec": 11.2254,
+    "config": "bge-m3"
+  },
+  {
+    "n_evaluated": 120,
+    "recall_at_3": 0.6296,
+    "mrr": 0.5924,
+    "citation_accuracy": 0.5083,
+    "form_accuracy": 0.8788,
+    "live_link_rate": 0.7576,
+    "context_adherence": 0.7949,
+    "avg_latency_sec": 10.0126,
+    "config": "vietnamese-bi-encoder-finetuned"
+  }
+]

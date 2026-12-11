@@ -1,0 +1,4 @@
+n_evaluated,recall_at_3,mrr,citation_accuracy,form_accuracy,live_link_rate,context_adherence,avg_latency_sec,config
+120,0.6667,0.592,0.5083,0.8485,0.7879,0.825,10.2293,vietnamese-bi-encoder
+120,0.7407,0.664,0.5167,0.9697,0.6364,0.852,11.2254,bge-m3
+120,0.6296,0.5924,0.5083,0.8788,0.7576,0.7949,10.0126,vietnamese-bi-encoder-finetuned
