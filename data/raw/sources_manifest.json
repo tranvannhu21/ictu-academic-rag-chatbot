@@ -538,5 +538,41 @@
     "hieu_luc": "mot_phan",
     "trang_thai_duyet": "da_tai",
     "ghi_chu": "PDF có sẵn text OCR; 248 trang (bắt đầu từ Mục lục, không có trang bìa; bỏ trang trống/chỉ có số trang: 248), không có PII. Nội dung tương tự DOC-44 (chứa QĐ 1262/2013, 17 CTĐT, quy trình đào tạo/khảo thí, dữ liệu cán bộ đến 26/7/2018); các phần công tác HSSV và học phí cũ đã được thay thế bởi DOC-40..42 và DOC-01..12."
+  },
+  {
+    "id": "DOC-46",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Sổ tay sinh viên Trường ĐH CNTT&TT (Bản 2022 - Dành cho SV K21)",
+    "file_path": "data/raw/quy_che/so_tay_sinh_vien_2022.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "mot_phan",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF có sẵn text OCR; 142 trang, không có trang trống, không có PII. Chứa các văn bản quy định cốt lõi mới: NĐ 81/2021/NĐ-CP (học phí & miễn/giảm), QĐ 51/2021 (học bổng ĐH chính quy), QĐ 580/2021 (quy chế đào tạo tín chỉ), QĐ 504/2021 & QĐ 588/2022 (học phí), QĐ 1146/2017 (thẻ SV), quy định nội/ngoại trú, hướng dẫn ĐK tín chỉ & thanh toán online. Các phần QĐ 862/2016, QĐ 952/2021, QĐ 929/2016 đã được thay thế bởi DOC-40..42."
+  },
+  {
+    "id": "DOC-47",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Sổ tay sinh viên Trường ĐH CNTT&TT (Bản 2021)",
+    "file_path": "data/raw/quy_che/so_tay_sinh_vien_2021.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "mot_phan",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF có sẵn text OCR; 250 trang, không có trang trống, không có PII. Chứa NĐ 81/2021/NĐ-CP, QĐ 51/2021, QĐ 580/2021, QĐ 504/2021, QĐ 1146/2017, nội/ngoại trú, hướng dẫn ĐK tín chỉ, thống kê cán bộ đến 10/8/2020 và CTĐT 23 ngành (tr. 128-239). Các phần QĐ 862/2016, QĐ 1061/2015, QĐ 462/2017, QĐ 929/2016 đã được thay thế bởi DOC-40..42."
+  },
+  {
+    "id": "DOC-48",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Sổ tay sinh viên Trường ĐH CNTT&TT (Bản 2020)",
+    "file_path": "data/raw/quy_che/so_tay_sinh_vien_2020.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "mot_phan",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF có sẵn text OCR; 255 trang (bỏ trang trống/chỉ có số trang: 255), không có PII. Đa số quy định nền cũ đã bị thay thế bởi DOC-40..42 và bản 2021-2022, nhưng bổ sung riêng QĐ 693/2011 (văn hóa học đường), QĐ 223/2017 (quản lý văn bằng), Chương III (tr. 240-241: phúc khảo, QĐ 543/2009, hoãn thi, ĐK bổ sung, hủy học phần) và 17 CTĐT (tr. 129-239)."
   }
 ]
