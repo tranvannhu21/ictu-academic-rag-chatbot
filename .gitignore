@@ -29,6 +29,7 @@ qdrant_storage/
 
 # Node / Frontend
 frontend/node_modules/
+frontend/.next/
 frontend/dist/
 frontend/build/
 npm-debug.log*
