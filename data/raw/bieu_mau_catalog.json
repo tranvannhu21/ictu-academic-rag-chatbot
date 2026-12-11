@@ -6,10 +6,10 @@
     "mo_ta_muc_dich": "Dành cho sinh viên đề nghị Phòng Đào tạo hỗ trợ đăng ký bổ sung lớp học phần khi đã hết hạn đăng ký trực tuyến.",
     "don_vi_tiep_nhan": "Phòng Đào tạo",
     "file_local": "data/raw/bieu_mau/don_xin_dang_ky_hoc_bo_sung.doc",
-    "url_tai": "",
-    "http_status": null,
-    "last_checked": null,
-    "trang_thai_duyet": "cho_bo_sung_url"
+    "url_tai": "https://docs.google.com/document/d/1I4VreVg3MgMU_fF0u888l-Q7RC1xdtqm/edit?usp=sharing&ouid=105809650003881430913&rtpof=true&sd=true",
+    "http_status": 200,
+    "last_checked": "2026-12-12",
+    "trang_thai_duyet": "da_duyet"
   },
   {
     "id": "BM-02",
@@ -18,10 +18,10 @@
     "mo_ta_muc_dich": "Dành cho sinh viên đề nghị Phòng Đào tạo hỗ trợ hủy lớp học phần đã đăng ký khi đã hết hạn đăng ký trực tuyến.",
     "don_vi_tiep_nhan": "Phòng Đào tạo",
     "file_local": "data/raw/bieu_mau/don_xin_huy_hoc_phan.doc",
-    "url_tai": "",
-    "http_status": null,
-    "last_checked": null,
-    "trang_thai_duyet": "cho_bo_sung_url"
+    "url_tai": "https://docs.google.com/document/d/1Hx-HAL6k_Be1zJbGywsvyzg0-X6hvSuh/edit?usp=sharing&ouid=105809650003881430913&rtpof=true&sd=true",
+    "http_status": 200,
+    "last_checked": "2026-12-12",
+    "trang_thai_duyet": "da_duyet"
   },
   {
     "id": "BM-03",
