@@ -1,0 +1,13 @@
+[
+  {
+    "id": "DOC-01",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Văn bản minh họa (xóa và thay bằng tài liệu thật)",
+    "file_path": "data/raw/quy_che/example.pdf",
+    "url_nguon": "https://ictu.edu.vn/...",
+    "ngay_tai": "2026-11-12",
+    "dinh_dang": "pdf",
+    "trang_thai_duyet": "cho_duyet",
+    "ghi_chu": "Ghi rõ nguồn công khai hoặc GVHD/Khoa cung cấp"
+  }
+]

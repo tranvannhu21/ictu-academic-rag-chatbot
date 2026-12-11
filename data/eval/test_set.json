@@ -1,0 +1,11 @@
+[
+  {
+    "id": "TEST-001",
+    "nhom_cau_hoi": "tra_cuu_quy_dinh",
+    "cau_hoi": "Câu hỏi mẫu tra cứu quy định (bộ test chính thức cần >= 100 câu gồm: tra_cuu_quy_dinh, tim_bieu_mau, ngoai_pham_vi)",
+    "doan_nguon_chuan": "Đoạn văn bản gốc chứa căn cứ trả lời (null nếu ngoai_pham_vi)",
+    "nguon_tai_lieu": "DOC-01",
+    "bieu_mau_chuan_id": null,
+    "dap_an_tham_khao": "Câu trả lời chuẩn bám sát tài liệu hoặc từ chối khi thiếu căn cứ."
+  }
+]

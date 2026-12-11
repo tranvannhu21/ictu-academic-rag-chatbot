@@ -1,0 +1,12 @@
+[
+  {
+    "id": "BM-01",
+    "nhom": "hoc_vu",
+    "ten_bieu_mau": "Mẫu đơn minh họa (xóa và thay bằng dữ liệu thật từ cổng ICTU)",
+    "mo_ta_muc_dich": "Mô tả ngắn mục đích sử dụng biểu mẫu theo văn bản/cổng thông tin chính thức của ICTU.",
+    "url_tai": "https://ictu.edu.vn/...",
+    "http_status": null,
+    "last_checked": null,
+    "trang_thai_duyet": "cho_duyet"
+  }
+]

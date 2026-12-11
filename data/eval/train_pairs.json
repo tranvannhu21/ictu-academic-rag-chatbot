@@ -1,0 +1,8 @@
+[
+  {
+    "id": "TRAIN-001",
+    "cau_hoi": "Câu hỏi mẫu dùng để huấn luyện/tinh chỉnh embedding (tách biệt hoàn toàn với test_set.json)",
+    "doan_nguon": "Đoạn văn bản gốc trích từ tài liệu học vụ đã duyệt.",
+    "nguon_tai_lieu": "DOC-01"
+  }
+]

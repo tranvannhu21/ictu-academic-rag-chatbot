@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Large Models, Weights & Vector Indexes
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.gguf
+models/
+checkpoints/
+vector_store/
+chroma_db/
+faiss_index/
+qdrant_storage/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+npm-debug.log*
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
