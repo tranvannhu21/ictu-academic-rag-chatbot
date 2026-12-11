@@ -38,3 +38,7 @@ npm-debug.log*
 Thumbs.db
 .vscode/
 .idea/
+
+# Intermediate OCR cache (contains raw pages prior to PII stripping)
+data/processed/_ocr_cache/
+tools/tessdata/

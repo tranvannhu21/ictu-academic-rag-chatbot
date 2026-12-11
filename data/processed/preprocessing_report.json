@@ -1,0 +1,10 @@
+{
+  "total_manifest_docs": 77,
+  "processed_docs": 77,
+  "missing_cache_docs": [],
+  "total_chunks": 8953,
+  "avg_chunk_chars": 479.4,
+  "total_pii_lines_removed": 2232,
+  "total_pii_tokens_masked": 0,
+  "total_bieu_mau": 33
+}
