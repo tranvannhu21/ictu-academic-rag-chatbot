@@ -502,5 +502,41 @@
     "hieu_luc": "con_hieu_luc",
     "trang_thai_duyet": "da_tai",
     "ghi_chu": "PDF scan (chưa có OCR); 28 trang (5 chương, 30 điều + Phụ lục khung xử lý kỷ luật), không có PII; thay thế QĐ 862/QĐ-ĐHCNTT&TT (31/10/2016)."
+  },
+  {
+    "id": "DOC-43",
+    "mang": "quy_che",
+    "ten_tai_lieu": "QĐ 1146/QĐ-ĐHCNTT&TT (18/10/2017) - Quy định cấp phát và sử dụng thẻ sinh viên",
+    "file_path": "data/raw/quy_che/qd_1146_2017_cap_phat_su_dung_the_sinh_vien.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "con_hieu_luc",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF scan (chưa có OCR); 5 trang, không có PII."
+  },
+  {
+    "id": "DOC-44",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Sổ tay sinh viên Trường ĐH CNTT&TT (Năm 2019)",
+    "file_path": "data/raw/quy_che/so_tay_sinh_vien_2019.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "mot_phan",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF có sẵn text OCR; 254 trang (bỏ trang trống/chỉ có số trang: 7, 110, 127, 254), không có PII. Chứa QĐ 1262/QĐ-ĐHCNTT&TT (30/12/2013) quy định đào tạo tín chỉ, 17 CTĐT, quy trình khảo thí/đào tạo, hướng dẫn đăng ký tín chỉ; lưu ý các phần công tác HSSV và học phí cũ (QĐ 862/2016, QĐ 1061/2015, QĐ 929/2016, NĐ 86/2015, QĐ 583/2018) đã được thay thế bởi DOC-40..42 và DOC-01..12."
+  },
+  {
+    "id": "DOC-45",
+    "mang": "quy_che",
+    "ten_tai_lieu": "Sổ tay sinh viên Trường ĐH CNTT&TT (Bản 2018)",
+    "file_path": "data/raw/quy_che/so_tay_sinh_vien_2018.pdf",
+    "url_nguon": "",
+    "ngay_tai": "2026-12-11",
+    "dinh_dang": "pdf",
+    "hieu_luc": "mot_phan",
+    "trang_thai_duyet": "da_tai",
+    "ghi_chu": "PDF có sẵn text OCR; 248 trang (bắt đầu từ Mục lục, không có trang bìa; bỏ trang trống/chỉ có số trang: 248), không có PII. Nội dung tương tự DOC-44 (chứa QĐ 1262/2013, 17 CTĐT, quy trình đào tạo/khảo thí, dữ liệu cán bộ đến 26/7/2018); các phần công tác HSSV và học phí cũ đã được thay thế bởi DOC-40..42 và DOC-01..12."
   }
 ]
