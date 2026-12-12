@@ -31,6 +31,7 @@ export interface ChatApiResponse {
   forms: FormItem[];
   latency_ms: number;
   mode: string;
+  llm_used?: boolean;
 }
 
 export interface HealthResponse {
@@ -39,7 +40,9 @@ export interface HealthResponse {
   total_chunks: number;
   total_forms: number;
   llm_mode: string;
-  embedding_recommended: string;
+  embedding_model?: string;
+  vector_store_ready?: boolean;
+  retrieval_error?: string | null;
 }
 
 export interface ExperimentRow {

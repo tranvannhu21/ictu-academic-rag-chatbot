@@ -41,3 +41,36 @@
 ├── frontend/                 # Giao diện web hỏi đáp & trang quản trị
 └── docs/                     # Khảo sát SV, đặc tả, kiến trúc RAG, hướng dẫn cài đặt & báo cáo
 ```
+
+## Hướng dẫn cài đặt và chạy local
+
+### 1. Cài đặt môi trường Python
+```bash
+pip install -r requirements.txt
+```
+> Lưu ý: Dense retrieval sử dụng `sentence-transformers` (mặc định `BAAI/bge-m3`). Khi chạy lần đầu, hệ thống sẽ tính embedding cho toàn bộ chunk và biểu mẫu rồi lưu vào thư mục `vector_store/` (`chunks_embeddings.npy`, `forms_embeddings.npy`, `metadata.json`). Bạn cũng có thể tạo sẵn `vector_store/` trên Google Colab rồi chép về thư mục gốc dự án.
+
+### 2. Cấu hình biến môi trường
+- `ADMIN_TOKEN` *(bắt buộc cho trang Quản trị)*: mã xác thực gửi qua header `X-Admin-Token`. Nếu không đặt, các API quản trị sẽ bị khóa (`HTTP 503`).
+- `EMBEDDING_MODEL` *(tùy chọn, mặc định `BAAI/bge-m3`)*: chọn mô hình embedding (`BAAI/bge-m3`, `bkai-foundation-models/vietnamese-bi-encoder`, hoặc đường dẫn model fine-tune).
+- `VECTOR_STORE_DIR` *(tùy chọn, mặc định `./vector_store`)*.
+- `SIMILARITY_THRESHOLD` *(tùy chọn, mặc định `0.35`)*: ngưỡng tương đồng cosine để từ chối câu hỏi thiếu căn cứ.
+- `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL` *(tùy chọn, mặc định `Qwen/Qwen2.5-7B-Instruct`)*: endpoint OpenAI-compatible của Qwen. Nếu không cấu hình hoặc không kết nối được, hệ thống tự chuyển sang chế độ trích đoạn văn bản và thông báo rõ trên giao diện.
+
+Ví dụ trên PowerShell:
+```powershell
+$env:ADMIN_TOKEN = "your-secret-token"
+$env:EMBEDDING_MODEL = "BAAI/bge-m3"
+# Tùy chọn nếu có server Qwen2.5-7B-Instruct:
+# $env:LLM_BASE_URL = "http://localhost:8001/v1"
+```
+
+### 3. Build giao diện (nếu có chỉnh sửa `frontend/src`) & chạy server
+```bash
+cd frontend
+npm install
+npm run build
+cd ..
+python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
+```
+Sau đó mở trình duyệt tại `http://127.0.0.1:8000`.

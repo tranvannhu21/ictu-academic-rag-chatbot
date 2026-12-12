@@ -118,18 +118,23 @@ def sync_bieu_mau_index(catalog: list[dict[str, Any]]) -> None:
 @app.get("/api/health")
 def health() -> dict[str, Any]:
     return {
-        "status": "ok",
+        "status": "ok" if engine.is_ready else "degraded",
         "total_docs": len(engine.manifest),
         "total_chunks": len(engine.chunks),
         "total_forms": len(engine.forms),
-        "llm_mode": engine.llm_model if engine.llm_base_url else "grounded_extractive",
-        "embedding_recommended": "BAAI/bge-m3",
+        "llm_mode": engine.llm_model if engine.llm_base_url else "extractive_fallback",
+        "embedding_model": engine.embedding_model,
+        "vector_store_ready": engine.is_ready,
+        "retrieval_error": engine.retrieval_error,
     }
 
 
 @app.post("/api/chat")
 def chat(req: ChatRequest) -> dict[str, Any]:
-    return engine.answer(req.question, mang=req.mang, top_k=req.top_k)
+    try:
+        return engine.answer(req.question, mang=req.mang, top_k=req.top_k)
+    except RuntimeError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
 
 
 @app.get("/api/forms")
@@ -188,7 +193,7 @@ def admin_update_form(
 
     CATALOG_PATH.write_text(json.dumps(catalog, ensure_ascii=False, indent=2), encoding="utf-8")
     sync_bieu_mau_index(catalog)
-    engine.reload_index()
+    engine.reload_index(rebuild_forms=True)
     return {"updated": target}
 
 
@@ -299,7 +304,7 @@ async def admin_upload_document(
             }
             fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
 
-    stats = engine.reload_index()
+    stats = engine.reload_index(rebuild_chunks=True)
     return {
         "document": entry,
         "added_chunks": len(new_chunks),

@@ -31,15 +31,23 @@ interface RagSourcesArgs {
   forms: FormItem[];
   latency_ms: number;
   mode: string;
+  llm_used?: boolean;
 }
 
 const RagSourcesToolUI = makeAssistantToolUI<RagSourcesArgs, { ok: boolean }>({
   toolName: "rag_sources",
   render: ({ args }) => {
     if (!args) return null;
-    const { refused, citations, forms, latency_ms, mode } = args;
+    const { refused, citations, forms, latency_ms, mode, llm_used } = args;
+    const isExtractiveOnly =
+      !refused && (llm_used === false || mode === "extractive_fallback" || mode === "grounded_extractive");
     return (
       <div className="mt-3 space-y-2.5">
+        {isExtractiveOnly && (
+          <div className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-900">
+            <strong>Chế độ trích đoạn văn bản:</strong> Chưa kết nối được mô hình Qwen2.5-7B-Instruct, hệ thống đang hiển thị trực tiếp các đoạn tài liệu liên quan tìm được.
+          </div>
+        )}
         <div className="flex flex-wrap items-center gap-2 text-xs">
           <span
             className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 font-semibold ${
@@ -285,6 +293,7 @@ export default function ChatView() {
                   forms: data.forms,
                   latency_ms: data.latency_ms,
                   mode: data.mode,
+                  llm_used: Boolean(data.llm_used),
                 },
                 argsText: JSON.stringify({
                   refused: data.refused,
@@ -292,6 +301,7 @@ export default function ChatView() {
                   forms: data.forms,
                   latency_ms: data.latency_ms,
                   mode: data.mode,
+                  llm_used: Boolean(data.llm_used),
                 }),
                 result: { ok: true },
               },
