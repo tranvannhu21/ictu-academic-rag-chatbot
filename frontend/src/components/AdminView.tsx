@@ -35,6 +35,10 @@ export default function AdminView({
   const [uploadingDoc, setUploadingDoc] = useState(false);
 
   useEffect(() => {
+    if (!adminToken) {
+      setExperiments([]);
+      return;
+    }
     let active = true;
     setExpLoading(true);
     setExpError("");
@@ -63,7 +67,7 @@ export default function AdminView({
     return () => {
       active = false;
     };
-  }, []);
+  }, [adminToken]);
 
   useEffect(() => {
     if (forms.length > 0 && !forms.some((f) => f.id === editBmId)) {
@@ -190,70 +194,21 @@ export default function AdminView({
   return (
     <div className="space-y-4">
       <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
-        <h2 className="text-base font-bold text-slate-900">
-          Kết quả Thực nghiệm 03 Cấu hình Embedding (120 câu test)
-        </h2>
-        <p className="mt-0.5 text-xs text-slate-600">
-          LLM cố định: <code>Qwen2.5-7B-Instruct</code> • Đánh giá trên tập kiểm thử tách biệt hoàn toàn với tập train.
-        </p>
-        {expLoading ? (
-          <p className="mt-3 text-xs text-slate-500">Đang tải kết quả thực nghiệm...</p>
-        ) : expError ? (
-          <p className="mt-3 rounded-lg bg-red-50 p-2.5 text-xs text-red-700">{expError}</p>
-        ) : (
-          <div className="mt-3 overflow-x-auto">
-            <table className="w-full border-collapse text-left text-xs">
-              <thead>
-                <tr className="border-b border-slate-200 bg-slate-50 text-slate-700">
-                  <th className="px-3 py-2">Cấu hình Embedding</th>
-                  <th className="px-3 py-2">Recall@3</th>
-                  <th className="px-3 py-2">MRR</th>
-                  <th className="px-3 py-2">Citation Acc</th>
-                  <th className="px-3 py-2">Form Acc</th>
-                  <th className="px-3 py-2">Live Link</th>
-                  <th className="px-3 py-2">Context Adh.</th>
-                  <th className="px-3 py-2">Latency (s)</th>
-                </tr>
-              </thead>
-              <tbody>
-                {experiments.map((r) => (
-                  <tr
-                    key={r.config}
-                    className={`border-b border-slate-100 ${
-                      r.config === "bge-m3" ? "bg-blue-50/70 font-semibold text-blue-950" : ""
-                    }`}
-                  >
-                    <td className="px-3 py-2">{r.config}</td>
-                    <td className="px-3 py-2">{r.recall_at_3}</td>
-                    <td className="px-3 py-2">{r.mrr}</td>
-                    <td className="px-3 py-2">{r.citation_accuracy}</td>
-                    <td className="px-3 py-2">{r.form_accuracy}</td>
-                    <td className="px-3 py-2">{r.live_link_rate}</td>
-                    <td className="px-3 py-2">{r.context_adherence}</td>
-                    <td className="px-3 py-2">{r.avg_latency_sec}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        )}
-      </div>
-
-      <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
         <div className="flex items-center gap-2">
           <Lock className="h-4 w-4 text-blue-700" />
           <h2 className="text-base font-bold text-slate-900">Xác thực Quản trị viên</h2>
         </div>
         <p className="mt-0.5 text-xs text-slate-600">
-          Nhập mã xác thực quản trị (<code>X-Admin-Token</code> từ biến môi trường <code>ADMIN_TOKEN</code>) để cập nhật link biểu mẫu hoặc tải lên PDF mới.
+          Nhập mã xác thực quản trị (<code>X-Admin-Token</code> từ biến môi trường <code>ADMIN_TOKEN</code>) để xem bảng thực nghiệm, cập nhật link biểu mẫu hoặc tải lên PDF mới.
         </p>
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <input
             type="password"
+            aria-label="Mã xác thực quản trị"
             value={tokenInput}
             onChange={(e) => setTokenInput(e.target.value)}
             placeholder="Nhập mã xác thực quản trị..."
-            className="rounded-xl border border-slate-200 px-3 py-2 text-sm outline-none focus:border-blue-500"
+            className="rounded-xl border border-slate-200 px-3 py-2 text-sm"
           />
           <button
             type="button"
@@ -274,7 +229,58 @@ export default function AdminView({
       </div>
 
       {adminToken && (
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+        <>
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+            <h2 className="text-base font-bold text-slate-900">
+              Kết quả Thực nghiệm 03 Cấu hình Embedding (120 câu test)
+            </h2>
+            <p className="mt-0.5 text-xs text-slate-600">
+              LLM cố định: <code>Qwen2.5-7B-Instruct</code> • Đánh giá trên tập kiểm thử tách biệt hoàn toàn với tập train.
+            </p>
+            {expLoading ? (
+              <p className="mt-3 text-xs text-slate-500">Đang tải kết quả thực nghiệm...</p>
+            ) : expError ? (
+              <p className="mt-3 rounded-lg bg-red-50 p-2.5 text-xs text-red-700">{expError}</p>
+            ) : (
+              <div className="mt-3 overflow-x-auto">
+                <table className="w-full border-collapse text-left text-xs">
+                  <thead>
+                    <tr className="border-b border-slate-200 bg-slate-50 text-slate-700">
+                      <th className="px-3 py-2">Cấu hình Embedding</th>
+                      <th className="px-3 py-2">Recall@3</th>
+                      <th className="px-3 py-2">MRR</th>
+                      <th className="px-3 py-2">Citation Acc</th>
+                      <th className="px-3 py-2">Form Acc</th>
+                      <th className="px-3 py-2">Live Link</th>
+                      <th className="px-3 py-2">Context Adh.</th>
+                      <th className="px-3 py-2">Latency (s)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {experiments.map((r) => (
+                      <tr
+                        key={r.config}
+                        className={`border-b border-slate-100 ${
+                          r.config === "bge-m3" ? "bg-blue-50/70 font-semibold text-blue-950" : ""
+                        }`}
+                      >
+                        <td className="px-3 py-2">{r.config}</td>
+                        <td className="px-3 py-2">{r.recall_at_3}</td>
+                        <td className="px-3 py-2">{r.mrr}</td>
+                        <td className="px-3 py-2">{r.citation_accuracy}</td>
+                        <td className="px-3 py-2">{r.form_accuracy}</td>
+                        <td className="px-3 py-2">{r.live_link_rate}</td>
+                        <td className="px-3 py-2">{r.context_adherence}</td>
+                        <td className="px-3 py-2">{r.avg_latency_sec}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </div>
+
+          <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
           <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
@@ -400,6 +406,7 @@ export default function AdminView({
             )}
           </div>
         </div>
+        </>
       )}
     </div>
   );

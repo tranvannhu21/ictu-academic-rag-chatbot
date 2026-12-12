@@ -5,7 +5,12 @@
 }
 
 body {
-  background-color: #f4f7fb;
-  color: #162235;
-  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: var(--font-be-vietnam-pro), system-ui, -apple-system, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
 }
