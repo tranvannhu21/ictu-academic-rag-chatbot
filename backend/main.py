@@ -40,7 +40,7 @@ from scripts.extract_and_ocr import process_document
 
 FRONTEND_OUT_DIR = REPO_ROOT / "frontend" / "out"
 RESULTS_PATH = REPO_ROOT / "results" / "embedding_comparison.json"
-ADMIN_TOKEN = os.environ.get("ADMIN_TOKEN", "ictu-admin-2026")
+ADMIN_TOKEN = os.environ.get("ADMIN_TOKEN", "").strip()
 VALID_MANG = {"hoc_phi", "hoc_bong", "quy_che"}
 
 app = FastAPI(
@@ -73,8 +73,16 @@ class FormUpdateRequest(BaseModel):
 
 
 def require_admin(x_admin_token: str = Header(default="")) -> None:
-    if x_admin_token != ADMIN_TOKEN:
-        raise HTTPException(status_code=401, detail="Sai hoặc thiếu mã xác thực Admin (X-Admin-Token).")
+    if not ADMIN_TOKEN:
+        raise HTTPException(
+            status_code=503,
+            detail="Chức năng quản trị đang bị khóa vì chưa cấu hình biến môi trường ADMIN_TOKEN.",
+        )
+    if x_admin_token.strip() != ADMIN_TOKEN:
+        raise HTTPException(
+            status_code=401,
+            detail="Sai hoặc thiếu mã xác thực Admin (X-Admin-Token).",
+        )
 
 
 def slugify_filename(text: str) -> str:

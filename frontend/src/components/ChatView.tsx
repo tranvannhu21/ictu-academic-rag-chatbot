@@ -1,6 +1,8 @@
 "use client";
 
 import React, { useMemo, useRef, useState } from "react";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import {
   AssistantRuntimeProvider,
   ComposerPrimitive,
@@ -17,6 +19,7 @@ import {
   CheckCircle2,
   ExternalLink,
   FileText,
+  Loader2,
   Send,
   Sparkles,
 } from "lucide-react";
@@ -134,10 +137,31 @@ const UserMessage = () => (
   </MessagePrimitive.Root>
 );
 
+const MarkdownText = ({ text }: { text: string }) => (
+  <div className="space-y-2 break-words [&>blockquote]:border-l-4 [&>blockquote]:border-blue-300 [&>blockquote]:bg-blue-50/50 [&>blockquote]:px-3 [&>blockquote]:py-1.5 [&>blockquote]:text-slate-700 [&>ol]:list-decimal [&>ol]:pl-5 [&>p]:leading-relaxed [&>ul]:list-disc [&>ul]:pl-5 [&_a]:text-blue-700 [&_a]:underline [&_strong]:font-semibold [&_strong]:text-slate-900">
+    <ReactMarkdown
+      remarkPlugins={[remarkGfm]}
+      components={{
+        a: ({ href, children }) => (
+          <a href={href} target="_blank" rel="noopener noreferrer">
+            {children}
+          </a>
+        ),
+      }}
+    >
+      {text}
+    </ReactMarkdown>
+  </div>
+);
+
 const AssistantMessage = () => (
   <MessagePrimitive.Root className="flex justify-start">
     <div className="max-w-[90%] rounded-2xl rounded-bl-sm border border-slate-200 bg-slate-50 px-4 py-3 text-sm leading-relaxed text-slate-800 shadow-xs">
-      <MessagePrimitive.Parts />
+      <MessagePrimitive.Parts
+        components={{
+          Text: MarkdownText,
+        }}
+      />
     </div>
   </MessagePrimitive.Root>
 );
@@ -221,42 +245,68 @@ export default function ChatView() {
             .join(" ")
             .trim() || "";
 
-        const resp = await fetch("/api/chat", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            question,
-            mang: mangRef.current,
-            top_k: 3,
-          }),
-        });
-        const data: ChatApiResponse = await resp.json();
+        try {
+          const resp = await fetch("/api/chat", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              question,
+              mang: mangRef.current,
+              top_k: 3,
+            }),
+          });
+          const raw = await resp.json().catch(() => null);
+          if (!resp.ok || !raw) {
+            const detail =
+              raw && typeof raw.detail === "string"
+                ? raw.detail
+                : `Máy chủ trả về lỗi (HTTP ${resp.status}).`;
+            return {
+              content: [
+                {
+                  type: "text",
+                  text: `Xin lỗi, không thể xử lý câu hỏi lúc này: ${detail}`,
+                },
+              ],
+            };
+          }
+          const data: ChatApiResponse = raw;
 
-        return {
-          content: [
-            { type: "text", text: data.answer },
-            {
-              type: "tool-call",
-              toolCallId: `rag-${Date.now()}`,
-              toolName: "rag_sources",
-              args: {
-                refused: data.refused,
-                citations: data.citations,
-                forms: data.forms,
-                latency_ms: data.latency_ms,
-                mode: data.mode,
+          return {
+            content: [
+              { type: "text", text: data.answer },
+              {
+                type: "tool-call",
+                toolCallId: `rag-${Date.now()}`,
+                toolName: "rag_sources",
+                args: {
+                  refused: data.refused,
+                  citations: data.citations,
+                  forms: data.forms,
+                  latency_ms: data.latency_ms,
+                  mode: data.mode,
+                },
+                argsText: JSON.stringify({
+                  refused: data.refused,
+                  citations: data.citations,
+                  forms: data.forms,
+                  latency_ms: data.latency_ms,
+                  mode: data.mode,
+                }),
+                result: { ok: true },
               },
-              argsText: JSON.stringify({
-                refused: data.refused,
-                citations: data.citations,
-                forms: data.forms,
-                latency_ms: data.latency_ms,
-                mode: data.mode,
-              }),
-              result: { ok: true },
-            },
-          ],
-        };
+            ],
+          };
+        } catch {
+          return {
+            content: [
+              {
+                type: "text",
+                text: "Xin lỗi, không thể kết nối đến máy chủ hỏi đáp. Vui lòng kiểm tra kết nối và thử lại.",
+              },
+            ],
+          };
+        }
       },
     }),
     []
@@ -308,6 +358,13 @@ export default function ChatView() {
               AssistantMessage,
             }}
           />
+
+          <ThreadPrimitive.If running>
+            <div className="flex items-center gap-2 text-xs text-slate-500">
+              <Loader2 className="h-3.5 w-3.5 animate-spin text-blue-600" />
+              <span>Đang tìm tài liệu và tổng hợp câu trả lời...</span>
+            </div>
+          </ThreadPrimitive.If>
         </ThreadPrimitive.Viewport>
 
         <ComposerPrimitive.Root className="flex items-center gap-2 border-t border-slate-200 bg-slate-50/70 p-3 rounded-b-2xl">

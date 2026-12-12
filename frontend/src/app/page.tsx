@@ -16,7 +16,10 @@ export default function HomePage() {
 
   const refreshHealth = useCallback(() => {
     fetch("/api/health")
-      .then((r) => r.json())
+      .then((r) => {
+        if (!r.ok) throw new Error("Health check failed");
+        return r.json();
+      })
       .then(setHealth)
       .catch(() => setHealth(null));
   }, []);

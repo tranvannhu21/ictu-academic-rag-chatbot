@@ -13,18 +13,35 @@ export default function FormsView({
   const [nhom, setNhom] = useState("all");
   const [items, setItems] = useState<FormItem[]>([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
 
   useEffect(() => {
     let active = true;
     setLoading(true);
+    setError("");
     fetch(`/api/forms?q=${encodeURIComponent(query)}&nhom=${encodeURIComponent(nhom)}`)
-      .then((r) => r.json())
+      .then(async (r) => {
+        if (!r.ok) {
+          throw new Error(`Không tải được danh mục biểu mẫu (HTTP ${r.status}).`);
+        }
+        return r.json();
+      })
       .then((data) => {
         if (!active) return;
         const list = data.items || [];
         setItems(list);
         if (query === "" && nhom === "all" && onFormsLoaded) {
           onFormsLoaded(list);
+        }
+      })
+      .catch((err) => {
+        if (active) {
+          setItems([]);
+          setError(
+            err instanceof Error
+              ? err.message
+              : "Lỗi kết nối máy chủ khi tải danh mục biểu mẫu."
+          );
         }
       })
       .finally(() => active && setLoading(false));
@@ -63,9 +80,8 @@ export default function FormsView({
           >
             <option value="all">Tất cả nhóm</option>
             <option value="hoc_vu">Học vụ</option>
-            <option value="thuc_tap">Thực tập</option>
-            <option value="che_do_chinh_sach">Chế độ chính sách</option>
-            <option value="tai_chinh">Tài chính</option>
+            <option value="hssv">Công tác sinh viên (HSSV)</option>
+            <option value="hoc_phi">Học phí</option>
           </select>
         </div>
       </div>
@@ -73,6 +89,14 @@ export default function FormsView({
       {loading ? (
         <div className="rounded-xl border border-slate-200 bg-white p-6 text-sm text-slate-500">
           Đang tải danh mục biểu mẫu...
+        </div>
+      ) : error ? (
+        <div className="rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700">
+          {error}
+        </div>
+      ) : items.length === 0 ? (
+        <div className="rounded-xl border border-slate-200 bg-white p-6 text-sm text-slate-500">
+          Không tìm thấy biểu mẫu phù hợp với bộ lọc hiện tại.
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">
