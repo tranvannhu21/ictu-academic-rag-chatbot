@@ -1,4 +1,4 @@
-n_evaluated,recall_at_3,mrr,citation_accuracy,form_accuracy,live_link_rate,context_adherence,avg_latency_sec,config
-120,0.6667,0.592,0.5083,0.8485,0.7879,0.825,10.2293,vietnamese-bi-encoder
-120,0.7407,0.664,0.5167,0.9697,0.6364,0.852,11.2254,bge-m3
-120,0.6296,0.5924,0.5083,0.8788,0.7576,0.7949,10.0126,vietnamese-bi-encoder-finetuned
+n_evaluated,recall_at_3,recall_at_3_chunk,recall_at_3_doc,mrr,mrr_chunk,mrr_doc,citation_accuracy,form_accuracy,live_link_rate,form_with_live_link_rate,returned_urls_total,context_adherence,avg_latency_sec,config
+120,0.5093,0.5093,0.6667,0.417,0.417,0.592,0.5167,0.8485,0.9189,0.9091,37,0.8209,8.1576,vietnamese-bi-encoder
+120,0.6389,0.6389,0.7407,0.5486,0.5486,0.664,0.5,0.9697,1.0,0.9394,35,0.8506,8.6802,bge-m3
+120,0.4352,0.4352,0.6111,0.3906,0.3906,0.5529,0.4333,0.7879,0.9714,0.8182,35,0.795,7.4131,vietnamese-bi-encoder-finetuned
